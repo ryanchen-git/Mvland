@@ -1,6 +1,6 @@
-import Link from 'next/link';
+import { AuthForm } from '@/components/auth-form';
 import { InfoPage } from '@/components/info-page';
 
 export default function LoginPage() {
-  return <InfoPage title="會員登入"><p>新版會員系統正在整理中。舊站帳號資料並未遷移，請勿輸入舊密碼。</p><p><Link href="/signup">建立新版帳號</Link></p></InfoPage>;
+  return <InfoPage title="會員登入"><p>請使用新版建立的 Email 與密碼登入。舊站帳號資料未遷移，請勿輸入舊密碼。</p><AuthForm mode="login" /></InfoPage>;
 }
